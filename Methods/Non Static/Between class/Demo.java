@@ -1,4 +1,4 @@
-//ref variable
+ //ref variable
 
 class Demo{
 	int a = 76;

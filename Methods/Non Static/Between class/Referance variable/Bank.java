@@ -7,7 +7,7 @@ class User_1{
 	}
 }
 class User_2{
-	public void Deposite(int dep){
+	public void Deposite(int dep){ 
 		int bal = 10000;
 		System.out.println(bal+dep);
 	}

@@ -1,4 +1,4 @@
-//Using a ref variable access the non-static methods with in the class
+ //Using a ref variable access the non-static methods with in the class
 
 class Area {
 	double pi = 3.142;
